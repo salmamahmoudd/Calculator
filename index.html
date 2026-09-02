@@ -1,54 +1,63 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Calculator</title>
-    <link rel="stylesheet" href="./index.css">
-</head>
-<body>
-    <div class="calculator_container" id="cont">
-         <div class="display_area">
-      <div id="prev" class="prev-display"></div>
-      <div id="current" class="current-display">0</div>
-    </div>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <div class="calculator_row">
-      <button type="button">C</button>
-      <button type="button">(</button>
-      <button type="button">)</button>
-      <button type="button">÷</button>
-    </div>
+    <title>Premium Calculator</title>
 
-    <div class="calculator_row">
-      <button type="button">7</button>
-      <button type="button">8</button>
-      <button type="button">9</button>
-      <button type="button">×</button>
-    </div>
+    <link rel="stylesheet" href="./index.css" />
+  </head>
 
-    <div class="calculator_row">
-      <button type="button">4</button>
-      <button type="button">5</button>
-      <button type="button">6</button>
-      <button type="button">-</button>
-    </div>
+  <body>
+    <main class="calculator" id="calculator">
+      <!-- Display -->
+      <section class="display">
+        <div class="previous-display" id="prev"></div>
 
-    <div class="calculator_row">
-      <button type="button">1</button>
-      <button type="button">2</button>
-      <button type="button">3</button>
-      <button type="button">+</button>
-    </div>
+        <div class="current-display" id="current">0</div>
+      </section>
 
-    <div class="calculator_row">
-      <button type="button">DEL</button>
-      <button type="button">0</button>
-      <button type="button">.</button>
-      <button type="button" class="equal">=</button>
-    </div>
-  </div>
+      <!-- Calculator Buttons -->
+      <section class="buttons">
+        <button class="action clear" type="button" data-value="C">C</button>
+
+        <button class="action" type="button" data-value="(">(</button>
+
+        <button class="action" type="button" data-value=")">)</button>
+
+        <button class="operator" type="button" data-value="÷">÷</button>
+
+        <button type="button" data-value="7">7</button>
+        <button type="button" data-value="8">8</button>
+        <button type="button" data-value="9">9</button>
+
+        <button class="operator" type="button" data-value="×">×</button>
+
+        <button type="button" data-value="4">4</button>
+        <button type="button" data-value="5">5</button>
+        <button type="button" data-value="6">6</button>
+
+        <button class="operator" type="button" data-value="-">−</button>
+
+        <button type="button" data-value="1">1</button>
+        <button type="button" data-value="2">2</button>
+        <button type="button" data-value="3">3</button>
+
+        <button class="operator" type="button" data-value="+">+</button>
+
+        <button class="action delete" type="button" data-value="DEL">
+          DEL
+        </button>
+
+        <button type="button" data-value="0">0</button>
+
+        <button type="button" data-value=".">.</button>
+
+        <button class="equal" type="button" data-value="=">=</button>
+      </section>
+    </main>
 
     <script src="./index.js"></script>
-</body>
+  </body>
 </html>
